@@ -15,6 +15,7 @@ The style attribute is used to add styles to an element, such as color, font, si
 The lang attribute of the <html> tag declares the language of the Web page  
 The title attribute defines some extra information about an element  
 ---
+***
 # Formatting Elements
 <b> - Bold text  
 <strong> - Important text  
