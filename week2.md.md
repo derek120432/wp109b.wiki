@@ -16,6 +16,8 @@ The lang attribute of the <html> tag declares the language of the Web page
 The title attribute defines some extra information about an element  
 ***
 # Formatting Elements
+*[element](element.md)
+```html
 <b> - Bold text  
 <strong> - Important text  
 <i> - Italic text  
@@ -26,3 +28,4 @@ The title attribute defines some extra information about an element
 <ins> - Inserted text  
 <sub> - Subscript text  
 <sup> - Superscript text  
+```
