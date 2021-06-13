@@ -35,7 +35,6 @@ The title attribute defines some extra information about an element
 ```html
 <h1 style="background-color:rgb(255, 99, 71);"></h1>
 ```  
-<h1 style="background-color:rgb(255, 99, 71);">123</h1>
 * HEX
 ```html
 <h1 style="background-color:#ff6347;">...</h1>
