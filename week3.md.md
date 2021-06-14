@@ -43,6 +43,7 @@ Margin - Clears an area outside the border. The margin is transparent
 ***
 ## The position Property
 * [EXAMPLE ](exampl3.md)  
+
 The position property specifies the type of positioning method used for an element.
 
 There are five different position values:  
