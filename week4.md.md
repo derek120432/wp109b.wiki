@@ -27,7 +27,7 @@ div:hover p {
   display: block;
 }
 ```
-/ CSS - The :lang Pseudo-class
+* CSS - The :lang Pseudo-class
 The :lang pseudo-class allows you to define special rules for different languages.  
 
 In the example below, :lang defines the quotation marks for <q> elements with lang="no":
