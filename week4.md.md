@@ -14,7 +14,7 @@ div:hover {
   background-color: blue;
 }
 ```
----
+***
 * Simple Tooltip Hover
 Hover over a <div> element to show a <p> element (like a tooltip):  
 ```CSS
@@ -28,7 +28,7 @@ div:hover p {
   display: block;
 }
 ```
----
+***
 * CSS - The :lang Pseudo-class
 The :lang pseudo-class allows you to define special rules for different languages.  
 
