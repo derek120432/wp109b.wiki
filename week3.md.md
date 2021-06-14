@@ -2,6 +2,7 @@
 ***
 ## out line style
 * [example](example1.md)  
+
 The outline-style property specifies the style of the outline, and can have one of the following values:  
 
 dotted - Defines a dotted outline  
@@ -40,3 +41,15 @@ Padding - Clears an area around the content. The padding is transparent
 Border - A border that goes around the padding and content  
 Margin - Clears an area outside the border. The margin is transparent  
 ***
+## The position Property
+* [EXAMPLE ](exampl3.md)  
+The position property specifies the type of positioning method used for an element.
+
+There are five different position values:  
+
+static  
+relative  
+fixed  
+absolute  
+sticky  
+Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. They also work differently depending on the position value.  
