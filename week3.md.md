@@ -1,5 +1,6 @@
 # CSS
 ***
+* [example](example.md)
 ## out line style
 The outline-style property specifies the style of the outline, and can have one of the following values:  
 
