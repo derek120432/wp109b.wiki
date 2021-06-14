@@ -24,7 +24,7 @@ The id of an element is unique within a page, so the id selector is used to sele
 To select an element with a specific id, write a hash (#) character, followed by the id of the element.  
 ***
 ## CSS background-image
-* [example](example2.md) 
+* [example](example2.md)  
 The background-image property specifies an image to use as the background of an element.  
 
 By default, the image is repeated so it covers the entire element.  
