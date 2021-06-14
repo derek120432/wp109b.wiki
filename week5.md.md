@@ -40,7 +40,7 @@ document.getElementById("demo").innerHTML = "My First JavaScript";
 </script>
 ```
 ***
-* JavaScript in <head>  
+* JavaScript in < head >  
 In this example, a JavaScript function is placed in the <head> section of an HTML page.  
 
 The function is invoked (called) when a button is clicked:  
@@ -63,7 +63,7 @@ function myFunction() {
 </html>
 ```
 ***
-* JavaScript in <body>  
+* JavaScript in < body >  
 In this example, a JavaScript function is placed in the <body> section of an HTML page.  
 
 The function is invoked (called) when a button is clicked:  
