@@ -1,7 +1,7 @@
 # CSS
 ***
 ## out line style
-* [example](example.md)  
+* [example](example1.md)  
 The outline-style property specifies the style of the outline, and can have one of the following values:  
 
 dotted - Defines a dotted outline  
@@ -22,4 +22,10 @@ The id selector uses the id attribute of an HTML element to select a specific el
 The id of an element is unique within a page, so the id selector is used to select one unique element!  
 
 To select an element with a specific id, write a hash (#) character, followed by the id of the element.  
+***
+## CSS background-image
+* [example](example2.md) 
+The background-image property specifies an image to use as the background of an element.  
+
+By default, the image is repeated so it covers the entire element.  
 ***
