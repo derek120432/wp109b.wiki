@@ -1,4 +1,4 @@
-# CSS From w3schools
+# CSS From w3schools.com
 ***
 ## out line style
 * [example](example1.md)  
