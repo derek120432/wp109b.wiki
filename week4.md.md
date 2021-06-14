@@ -7,7 +7,7 @@ For example, it can be used to:
 Style an element when a user mouses over it  
 Style visited and unvisited links differently  
 Style an element when it gets focus
-* Hover on <div>
+*  Hover on <div>
 An example of using the :hover pseudo-class on a <div> element:
 ```CSS
 div:hover {
@@ -15,7 +15,7 @@ div:hover {
 }
 ```
 ***
-- Simple Tooltip Hover
+-  Simple Tooltip Hover
 Hover over a <div> element to show a <p> element (like a tooltip):
 ```CSS
 p {
@@ -29,7 +29,7 @@ div:hover p {
 }
 ```
 ***
-* CSS - The :lang Pseudo-class
+*  CSS - The :lang Pseudo-class
 The :lang pseudo-class allows you to define special rules for different languages.  
 
 In the example below, :lang defines the quotation marks for <q> elements with lang="no":
@@ -50,3 +50,6 @@ q:lang(no) {
 </html>
 ```
 ***
+## CSS Opacity / Transparency
+### 　Transparent Image
+he opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
