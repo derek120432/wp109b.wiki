@@ -51,5 +51,5 @@ q:lang(no) {
 ```
 ***
 ## CSS Opacity / Transparency
-### 　Transparent Image
-he opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
+### Transparent Image
+   he opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
