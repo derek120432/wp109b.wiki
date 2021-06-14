@@ -6,17 +6,16 @@ For example, it can be used to:
 
 Style an element when a user mouses over it  
 Style visited and unvisited links differently  
-Style an element when it gets focus  
-* Hover on <div>  
+Style an element when it gets focus
+* Hover on <div>
 An example of using the :hover pseudo-class on a <div> element:
 ```CSS
 div:hover {
   background-color: blue;
 }
 ```
-***
-* Simple Tooltip Hover
-Hover over a <div> element to show a <p> element (like a tooltip):  
+- Simple Tooltip Hover
+Hover over a <div> element to show a <p> element (like a tooltip):
 ```CSS
 p {
   display: none;
@@ -28,11 +27,10 @@ div:hover p {
   display: block;
 }
 ```
-***
-* CSS - The :lang Pseudo-class
+/ CSS - The :lang Pseudo-class
 The :lang pseudo-class allows you to define special rules for different languages.  
 
-In the example below, :lang defines the quotation marks for <q> elements with lang="no":  
+In the example below, :lang defines the quotation marks for <q> elements with lang="no":
 ```CSS
 <html>
 <head>
