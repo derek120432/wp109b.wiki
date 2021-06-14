@@ -38,6 +38,7 @@ In HTML, JavaScript code is inserted between <script> and </script> tags.
 <script>
 document.getElementById("demo").innerHTML = "My First JavaScript";
 </script>
+```
 ***
 * JavaScript in <head>
 In this example, a JavaScript function is placed in the <head> section of an HTML page.  
