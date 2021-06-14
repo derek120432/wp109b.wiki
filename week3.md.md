@@ -1,7 +1,7 @@
 # CSS
 ***
 ## out line style
-* [example](example.md)
+* [example](example.md)  
 The outline-style property specifies the style of the outline, and can have one of the following values:  
 
 dotted - Defines a dotted outline  
